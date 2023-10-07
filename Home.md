@@ -4,8 +4,8 @@ For this documentation I am going to assume that you are familiar with basic cod
 I am also going to assume that you are familiar with the programing language brainfuck (You can read about it [here](https://en.wikipedia.org/wiki/Brainfuck), and you can watch a video about it [here](https://www.youtube.com/watch?v=-3C200nCwpk&t=443s)).   
     
 Contents:
-- Solving a Sudoku algorithmically
-- The Structure of the Brainfuck Sudoku Solver
+- [Solving a Sudoku algorithmically]
+- [The Structure of the Brainfuck Sudoku Solver]
 - Important Brainfuck Snippets
     - Resetting a memory address
     - The importance of empty and non empty memory
