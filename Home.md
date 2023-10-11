@@ -6,7 +6,7 @@ First of all I will go over how brainfuck works and a few pieces of brainfuck co
 
     
 ### Contents:
-- brainfuck overview
+- [brainfuck overview]()
     - Language design
     - Resetting a cell
     - The importance of empty and non empty cells
