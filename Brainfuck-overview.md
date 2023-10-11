@@ -1,1 +1,6 @@
-hello
+# Language design
+The language consists of eight [commands](https://en.wikipedia.org/wiki/Command_(computing)). A brainfuck program is a sequence of these commands, possibly interspersed with other characters (which are ignored). The commands are executed sequentially, with some exceptions: an [instruction pointer](https://en.wikipedia.org/wiki/Program_Counter) begins at the first command, and each command it points to is executed, after which it normally moves forward to the next command. The program terminates when the instruction pointer moves past the last command.
+
+The brainfuck language uses a simple machine model consisting of the program and instruction pointer, as well as a one-dimensional array of at least 30,000 [byte](https://en.wikipedia.org/wiki/Byte) cells initialized to zero; a movable [data pointer](https://en.wikipedia.org/wiki/Pointer_(computer_programming)) (initialized to point to the leftmost byte of the array); and two streams of bytes for input and output (most often connected to a keyboard and a monitor respectively, and using the [ASCII](https://en.wikipedia.org/wiki/ASCII) character encoding).
+
+The eight language commands each consist of a single character:
